@@ -1,11 +1,12 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
-import Layout from './components/common/Layout';
+import Layout from './shared/ui/Layout';
 
-const ReportPage = React.lazy(() => import('./components/ReportPage'));
-const NoticePage = React.lazy(() => import('./components/NoticePage'));
-const AlbumPage = React.lazy(() => import('./components/AlbumPage'));
+const UserProfilePage = React.lazy(() => import('./pages/user-profile/UserProfilePage'));
+const ReportPage = React.lazy(() => import('./pages/report/ReportPage'));
+const NoticePage = React.lazy(() => import('./pages/notice/NoticePage'));
+const AlbumPage = React.lazy(() => import('./pages/album/AlbumPage'));
 
 export default function App() {
   return (
@@ -15,6 +16,10 @@ export default function App() {
           path="/"
           element={<Layout />}
         >
+          <Route
+            path="profile"
+            element={<UserProfilePage />}
+          />
           <Route
             path="report"
             element={<ReportPage />}

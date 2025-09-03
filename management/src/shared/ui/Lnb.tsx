@@ -24,6 +24,12 @@ export default function Lnb() {
       backgroundColor="#ffffff"
       borderRight="1px solid #e9ecef"
     >
+      <Link to="/profile">
+        <Text {...getStyleProps('profile')}>
+          프로파일
+        </Text>
+      </Link>
+      
       <Link to="/report">
         <Text {...getStyleProps('report')}>
           알림장
